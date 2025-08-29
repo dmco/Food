@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build",
+  "command": "c:\\Users\\Brody\\Documents\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build/MyQtApp_autogen/include -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtWidgets -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtCore -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtGui -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtSql -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -o CMakeFiles\\MyQtApp.dir\\MyQtApp_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\Brody\\Documents\\Qt\\Projects\\DMCo_Food\\DMCo_Food_v1\\build\\MyQtApp_autogen\\mocs_compilation.cpp",
+  "file": "C:\\Users\\Brody\\Documents\\Qt\\Projects\\DMCo_Food\\DMCo_Food_v1\\build\\MyQtApp_autogen\\mocs_compilation.cpp",
+  "output": "CMakeFiles\\MyQtApp.dir\\MyQtApp_autogen\\mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build",
+  "command": "c:\\Users\\Brody\\Documents\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build/MyQtApp_autogen/include -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtWidgets -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtCore -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtGui -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtSql -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -o CMakeFiles\\MyQtApp.dir\\main.cpp.obj -c C:\\Users\\Brody\\Documents\\Qt\\Projects\\DMCo_Food\\DMCo_Food_v1\\main.cpp",
+  "file": "C:\\Users\\Brody\\Documents\\Qt\\Projects\\DMCo_Food\\DMCo_Food_v1\\main.cpp",
+  "output": "CMakeFiles\\MyQtApp.dir\\main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build",
+  "command": "c:\\Users\\Brody\\Documents\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build/MyQtApp_autogen/include -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtWidgets -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtCore -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtGui -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtSql -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -o CMakeFiles\\MyQtApp.dir\\mainwindow.cpp.obj -c C:\\Users\\Brody\\Documents\\Qt\\Projects\\DMCo_Food\\DMCo_Food_v1\\mainwindow.cpp",
+  "file": "C:\\Users\\Brody\\Documents\\Qt\\Projects\\DMCo_Food\\DMCo_Food_v1\\mainwindow.cpp",
+  "output": "CMakeFiles\\MyQtApp.dir\\mainwindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build",
+  "command": "c:\\Users\\Brody\\Documents\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build/MyQtApp_autogen/include -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtWidgets -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtCore -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/mkspecs/win32-g++ -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtGui -isystem C:/Users/Brody/Documents/Qt/6.9.1/mingw_64/include/QtSql -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -o CMakeFiles\\MyQtApp.dir\\database.cpp.obj -c C:\\Users\\Brody\\Documents\\Qt\\Projects\\DMCo_Food\\DMCo_Food_v1\\database.cpp",
+  "file": "C:\\Users\\Brody\\Documents\\Qt\\Projects\\DMCo_Food\\DMCo_Food_v1\\database.cpp",
+  "output": "CMakeFiles\\MyQtApp.dir\\database.cpp.obj"
+}
+]

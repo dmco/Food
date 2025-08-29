@@ -1,0 +1,10 @@
+# ninja log v6
+24	2757	7781020026181288	MyQtApp_autogen/timestamp	8f2bcdeae413dceb
+24	2757	7781020026181288	MyQtApp_autogen/mocs_compilation.cpp	8f2bcdeae413dceb
+24	2757	7781020026181288	C:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build/MyQtApp_autogen/timestamp	8f2bcdeae413dceb
+24	2757	7781020026181288	C:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build/MyQtApp_autogen/mocs_compilation.cpp	8f2bcdeae413dceb
+2874	11275	7781020030899837	CMakeFiles/MyQtApp.dir/main.cpp.obj	86be9c687578cd8e
+3066	11290	7781020032816821	CMakeFiles/MyQtApp.dir/database.cpp.obj	3cc733540241f71
+2758	11480	7781020029736630	CMakeFiles/MyQtApp.dir/MyQtApp_autogen/mocs_compilation.cpp.obj	421f34f7b7dc684
+2963	12072	7781020031792850	CMakeFiles/MyQtApp.dir/mainwindow.cpp.obj	6275046b65f5937d
+12073	14698	7781020122884021	MyQtApp.exe	a300e835ee154a4b

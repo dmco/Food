@@ -1,0 +1,5 @@
+C:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build/CMakeFiles/MyQtApp.dir
+C:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build/CMakeFiles/edit_cache.dir
+C:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build/CMakeFiles/MyQtApp_autogen_timestamp_deps.dir
+C:/Users/Brody/Documents/Qt/Projects/DMCo_Food/DMCo_Food_v1/build/CMakeFiles/MyQtApp_autogen.dir
